@@ -7,12 +7,12 @@ keep_vars = true
 enabled = true
 
 #[[d1_databases]]
-binding = "db"			# D1 binding name; do not change
+binding = "DB"			# D1 binding name; do not change
 database_name = "cloudmail_vittacloud"		# D1 database name
 database_id = "c0ef666c-a44f-4c17-835a-cf40d28bc284"		# D1 database id
 
 #[[kv_namespaces]]
-binding = "kv"			# KV binding name; do not change
+binding = "KV_BINDING"			# KV binding name; do not change
 id = "2b499ba8e2d148ef9d54d30a1be7670d"					# KV namespace id
 
 #[[r2_buckets]]
